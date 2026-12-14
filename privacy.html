@@ -1,0 +1,78 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Privacy policy for Telefin</title>
+<style>
+:root{--bg:#fff;--text:#1b2430;--dim:#5a6675;--link:#0b63c5;--line:#dfe5ec}
+@media(prefers-color-scheme:dark){:root{--bg:#0b1522;--text:#e8eef5;--dim:#9fb0c3;--link:#6cb3ff;--line:#25364a}}
+body{background:var(--bg);color:var(--text);font:17px/1.6 -apple-system,system-ui,sans-serif;margin:0 auto;max-width:42rem;padding:24px 20px 64px}
+h1{font-size:1.8rem;line-height:1.25}h2{font-size:1.2rem;margin-top:2rem}a{color:var(--link)}nav,small{color:var(--dim)}
+section+section{border-top:1px solid var(--line);margin-top:3rem;padding-top:1rem}code{font-size:.85em;overflow-wrap:anywhere}
+</style>
+</head>
+<body>
+<nav><a href="./">Telefin support</a> · <a href="#zh">中文</a></nav>
+<section lang="en">
+<h1>Privacy policy for Telefin</h1>
+<p><small>Last updated: 14 December 2026</small></p>
+<p>Telefin is an app by Shanghai Underplay Technology Co., Ltd. It connects your iPhone to bots that run in Orca on your own Mac. We run no server for it, and we receive nothing from it: no messages, no usage data, no crash reports. There are no accounts, no advertising and no tracking.</p>
+<h2>What stays on your phone</h2>
+<ul>
+<li><strong>Keys.</strong> The SSH private key you paste and the identity of your Mac are stored in the iOS Keychain. They are used only to connect to your Mac and are not synced.</li>
+<li><strong>Your Macs.</strong> Name, address, port and user name are stored in the app and are part of your phone's backup, if you make one.</li>
+<li><strong>Pictures.</strong> Images from your chats and your bots' pictures are cached on the phone. iOS may clear this cache at any time, and the app clears chat images after 30 days.</li>
+<li><strong>Speech.</strong> What you dictate is recognized on the phone itself. If your phone cannot do that for your language, the app does not record.</li>
+</ul>
+<p>Deleting a Mac in Telefin deletes its key and its pictures from the phone. Do this before you remove the app: iOS can keep Keychain entries of removed apps.</p>
+<h2>What goes to your Mac</h2>
+<p>What you write, the images you attach and the answers you give go to the Mac you added, directly and encrypted over SSH. Location and camera details are removed from images first. Microphone, camera and photos are used only when you tap their buttons.</p>
+<p>On that Mac, Orca hands your messages and images to the AI services you set up for your bots. Which ones, and what they do with the content, is between you and them; see their privacy policies and Orca's. Telefin itself sends nothing to any AI service.</p>
+<h2>Other connections</h2>
+<ul>
+<li>A bot can put a page, such as a chart, into its reply. Such a page may load program libraries and fonts from jsDelivr, unpkg, cdnjs, esm.sh and Google Fonts. These services then see your phone's internet address. A page cannot reach your keys, your chats or anything else in the app.</li>
+<li>Links open in Safari or another app, and only when you tap them.</li>
+<li>If you choose Super Whisper for dictation, that app does the recognition under its own privacy policy.</li>
+</ul>
+<h2>Notifications</h2>
+<p>Telefin has a switch for notifications only if your Mac runs a separate program that sends them. Most people do not have it, and the app does not include it. If you turn notifications on, the app gives your Mac the address Apple assigned to your phone. Your Mac then sends Apple the bot's name, whether it replied or is waiting for an answer, and three identifiers that open the right chat. It never sends what was written. Turning notifications off removes the address from the Mac.</p>
+<h2>The demo</h2>
+<p>The demo is made up and runs inside the app. It connects to nothing, and what you write there is gone when you close the app.</p>
+<h2>Children</h2>
+<p>Telefin is a tool for people who run their own bots. It is not directed at children.</p>
+<h2>Changes and questions</h2>
+<p>A new version of this policy appears in the app and on its support page, with a new date at the top. For questions, use the contact on the support page: <a href="https://silvery5d.github.io/telefin-support/">https://silvery5d.github.io/telefin-support/</a></p>
+</section>
+<section lang="zh-Hans" id="zh">
+<h1>Telefin 隐私政策</h1>
+<p><small>最后更新：2026 年 12 月 14 日</small></p>
+<p>Telefin 是 Shanghai Underplay Technology Co., Ltd. 的应用，把你的 iPhone 连接到你自己 Mac 上 Orca 里的机器人。我们没有为它运行任何服务器，也不会从它收到任何东西：没有消息、没有使用数据、没有崩溃报告。没有账号，没有广告，没有跟踪。</p>
+<h2>留在手机上的内容</h2>
+<ul>
+<li><strong>密钥。</strong>你粘贴的 SSH 私钥和 Mac 的身份信息保存在 iOS 钥匙串里，只用来连接你的 Mac，不会同步。</li>
+<li><strong>你的 Mac 列表。</strong>名称、地址、端口和用户名保存在应用里。如果你备份手机，它们会包含在备份中。</li>
+<li><strong>图片。</strong>聊天图片和机器人头像缓存在手机上。iOS 可能随时清理缓存，聊天图片 30 天后由应用清除。</li>
+<li><strong>语音。</strong>语音在手机本机识别。如果手机不支持在本机识别你的语言，应用就不会录音。</li>
+</ul>
+<p>在 Telefin 里删除一台 Mac，会同时从手机删除它的密钥和图片。请在卸载应用之前这样做：iOS 可能会保留已卸载应用的钥匙串内容。</p>
+<h2>发到你 Mac 上的内容</h2>
+<p>你写的文字、附上的图片和给出的回答，通过 SSH 加密后直接发到你添加的 Mac。图片里的位置和相机信息会先被去掉。只有在你点按相应按钮时，才会使用麦克风、相机和照片。</p>
+<p>在那台 Mac 上，Orca 会把消息和图片交给你为机器人配置的 AI 服务。使用哪些服务、它们如何处理内容，由你和它们约定，请查看它们以及 Orca 的隐私政策。Telefin 本身不向任何 AI 服务发送内容。</p>
+<h2>其他连接</h2>
+<ul>
+<li>机器人可以在回复里放一个页面，例如图表。这样的页面可能从 jsDelivr、unpkg、cdnjs、esm.sh 和 Google Fonts 加载程序库和字体，这些服务会看到你手机的网络地址。页面无法接触应用里的密钥、聊天或其他内容。</li>
+<li>链接只有在你点按时才会在 Safari 或其他应用中打开。</li>
+<li>如果你选择用 Super Whisper 听写，识别由该应用完成，适用它自己的隐私政策。</li>
+</ul>
+<h2>通知</h2>
+<p>只有当你的 Mac 上运行着一个单独的通知发送程序时，Telefin 才会显示通知开关。大多数人没有这个程序，应用也不包含它。打开通知后，应用会把苹果分配给你手机的推送地址交给你的 Mac。之后由你的 Mac 向苹果发送机器人的名字、它是已回复还是在等你回答，以及用来打开对应聊天的三个标识。绝不发送消息内容。关闭通知会从 Mac 上删除这个地址。</p>
+<h2>演示</h2>
+<p>演示内容是虚构的，只在应用内运行，不连接任何设备。你在里面写的内容会在应用关闭后消失。</p>
+<h2>儿童</h2>
+<p>Telefin 面向运行自己机器人的人，不面向儿童。</p>
+<h2>变更与问题</h2>
+<p>新版政策会出现在应用和支持页面上，并更新顶部的日期。如有问题，请使用支持页面上的联系方式：<a href="https://silvery5d.github.io/telefin-support/">https://silvery5d.github.io/telefin-support/</a></p>
+</section>
+</body>
+</html>

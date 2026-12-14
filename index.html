@@ -1,0 +1,66 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Telefin support</title>
+<style>
+:root{--bg:#fff;--text:#1b2430;--dim:#5a6675;--link:#0b63c5;--line:#dfe5ec}
+@media(prefers-color-scheme:dark){:root{--bg:#0b1522;--text:#e8eef5;--dim:#9fb0c3;--link:#6cb3ff;--line:#25364a}}
+body{background:var(--bg);color:var(--text);font:17px/1.6 -apple-system,system-ui,sans-serif;margin:0 auto;max-width:42rem;padding:24px 20px 64px}
+h1{font-size:1.8rem;line-height:1.25}h2{font-size:1.2rem;margin-top:2rem}a{color:var(--link)}nav,small{color:var(--dim)}
+section+section{border-top:1px solid var(--line);margin-top:3rem;padding-top:1rem}code{font-size:.85em;overflow-wrap:anywhere}
+</style>
+</head>
+<body>
+<nav>Telefin · <a href="#zh">中文</a></nav>
+<section lang="en">
+<h1>Telefin support</h1>
+<p>Telefin is an iPhone app for chatting with the bots you run in Orca on your own Mac.</p>
+<h2>Contact</h2>
+<p>Write to us at <a href="https://github.com/silvery5d/telefin-support/issues">https://github.com/silvery5d/telefin-support/issues</a>. Please leave out names, addresses, keys and private messages: that page is public.</p>
+<h2>What you need</h2>
+<ul>
+<li>A Mac with Orca in Applications, open, with at least one bot</li>
+<li>System Settings, General, Sharing, Remote Login switched on</li>
+<li>An SSH key the Mac accepts. In the app, Settings, Set up a Mac shows the commands</li>
+</ul>
+<h2>It does not connect</h2>
+<ul>
+<li><strong>The Mac did not answer.</strong> Is it awake, and is the phone on the same Wi-Fi? Away from home you need a second address, for example one from Tailscale.</li>
+<li><strong>The phone cannot reach the Mac.</strong> In the iPhone's Settings, Privacy &amp; Security, Local Network, allow Telefin. A VPN or proxy app can also be in the way.</li>
+<li><strong>User name and key not accepted.</strong> The key's public half must be a line in <code>~/.ssh/authorized_keys</code> on the Mac. The key must not have a passphrase.</li>
+<li><strong>Orca gave no output.</strong> Orca must be in Applications and open.</li>
+</ul>
+<h2>Pictures, questions or images stopped working</h2>
+<p>This can happen after an update of Orca, because these parts rely on functions of Orca that are not documented. Chatting still works. Look for an update of Telefin, or tell us the Orca version shown in the small print.</p>
+<h2>Independent</h2>
+<p>Telefin is not made, endorsed or supported by the makers of Orca. The name Orca belongs to them.</p>
+<p><a href="privacy.html">Privacy policy</a></p>
+</section>
+<section lang="zh-Hans" id="zh">
+<h1>Telefin 支持</h1>
+<p>Telefin 是一个 iPhone 应用，用来和你自己 Mac 上 Orca 里的机器人聊天。</p>
+<h2>联系我们</h2>
+<p>请在 <a href="https://github.com/silvery5d/telefin-support/issues">https://github.com/silvery5d/telefin-support/issues</a> 留言。那个页面是公开的，请不要写姓名、地址、密钥或私人消息。</p>
+<h2>需要准备</h2>
+<ul>
+<li>一台在“应用程序”里装有 Orca 的 Mac，Orca 要开着，并至少有一个机器人</li>
+<li>在“系统设置”&gt;“通用”&gt;“共享”中打开“远程登录”</li>
+<li>一把 Mac 接受的 SSH 密钥。应用的 Settings &gt; Set up a Mac 里有现成命令</li>
+</ul>
+<h2>连接不上</h2>
+<ul>
+<li><strong>Mac 没有应答。</strong>确认 Mac 没有睡眠，手机和它在同一个 Wi-Fi。出门在外需要第二个地址，例如 Tailscale 的地址。</li>
+<li><strong>手机找不到 Mac。</strong>在 iPhone 的“设置”&gt;“隐私与安全性”&gt;“本地网络”中允许 Telefin。VPN 或代理应用也可能造成影响。</li>
+<li><strong>用户名和密钥不被接受。</strong>密钥的公钥部分必须是 Mac 上 <code>~/.ssh/authorized_keys</code> 里的一行，且密钥不能设密码。</li>
+<li><strong>Orca 没有输出。</strong>Orca 必须在“应用程序”里并且已经打开。</li>
+</ul>
+<h2>头像、问题卡片或图片不能用了</h2>
+<p>Orca 更新后可能出现这种情况，因为这些部分依赖 Orca 未公开文档的接口。文字聊天不受影响。请检查 Telefin 是否有更新，或把小字里显示的 Orca 版本告诉我们。</p>
+<h2>独立应用</h2>
+<p>Telefin 并非由 Orca 的开发者制作、认可或提供支持，Orca 名称归其所有者所有。</p>
+<p><a href="privacy.html">隐私政策</a></p>
+</section>
+</body>
+</html>
